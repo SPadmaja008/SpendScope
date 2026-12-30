@@ -28,3 +28,17 @@ A personal finance tracker for managing expenses, income, budgets, recurring bil
 
    ```powershell
    .\mvnw.cmd spring-boot:run
+3. Start the frontend:
+   cd frontend
+   npm install
+   npm run dev
+The backend runs on port 8081 and Vite runs on port 5174.
+Deployment
+The frontend is deployed on Vercel. The Spring Boot backend and MySQL database are deployed on Railway.
+
+Then push it to GitHub:
+
+```powershell
+git add README.md
+git commit -m "Add project README"
+git push
